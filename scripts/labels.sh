@@ -36,7 +36,7 @@ LABELS=(
   "factory:changes|FBCA04|Re-plan: comment what to change, then add this. A person with write access."
   "merge:ready|0E8A16|The factory may merge this reviewed PR. A person with write access; never an agent."
   "merge:hold|B60205|Stop: blocks pickup and every merge while present. Beats every other label."
-  "merge:yolo|D93F0B|Merge without approval or review evidence, never past a hold. Write access."
+  "merge:yolo|D93F0B|No wait for a person's approval; still needs review + green CI on the head. Never past a hold."
   "origin:agent|C5DEF5|Opened by an agent (visibility only)."
   "origin:user|BFD4F2|Opened by a person (visibility only)."
 )

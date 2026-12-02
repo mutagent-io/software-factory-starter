@@ -356,7 +356,7 @@ architech factory runs logs &lt;run-id&gt; --follow</code></pre>
       <tr><td><code>factory:changes</code></td><td>trigger</td><td>Re-plans, using your latest comment.</td><td><span class="pill p-person">person, write access</span></td></tr>
       <tr><td><code>merge:ready</code></td><td>gate</td><td>Lets the factory merge the reviewed PR.</td><td><span class="pill p-person">person, write access</span></td></tr>
       <tr><td><code>merge:hold</code></td><td>gate</td><td>Stops pickup and every merge while present. Beats every other label.</td><td><span class="pill p-any">a person</span></td></tr>
-      <tr><td><code>merge:yolo</code></td><td>gate</td><td>Merges without approval or review evidence, never past a hold.</td><td><span class="pill p-person">person, write access</span></td></tr>
+      <tr><td><code>merge:yolo</code></td><td>gate</td><td>Skips the wait for a person's approval; still needs a review and green CI on the exact head, never past a hold.</td><td><span class="pill p-person">person, write access</span></td></tr>
       <tr><td><code>origin:agent</code></td><td>visibility</td><td>The item was opened by an agent.</td><td><span class="pill p-factory">the factory</span></td></tr>
       <tr><td><code>origin:user</code></td><td>visibility</td><td>The item was opened by a person.</td><td><span class="pill p-any">a person or the issue template</span></td></tr>
     </tbody>
