@@ -214,7 +214,7 @@ One prefix per purpose. `scripts/labels.sh` creates them all.
 | `factory:changes` | trigger | Re-plans, using your latest comment | a person with write access |
 | `merge:ready` | gate | Lets the factory merge the reviewed PR | a person with write access |
 | `merge:hold` | gate | Stops pickup and every merge while present. Beats every other label | you |
-| `merge:yolo` | gate | Merges without approval or review evidence, never past a hold | a person with write access |
+| `merge:yolo` | gate | Skips the wait for a person's approval; still needs a review and green CI on the exact head, never past a hold | a person with write access |
 | `origin:agent` | visibility | The item was opened by an agent | the factory |
 | `origin:user` | visibility | The item was opened by a person | you, or the issue template |
 
